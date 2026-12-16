@@ -1,20 +1,37 @@
-<h1 align="center">Hi 👋, I'm Lavish Tembhare</h1>
-<h3 align="center">💻 Java Backend Developer | 🎮 Unity Game Dev | 🤖 AI/ML Explorer</h3>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=lavishtembhare&label=Profile%20views&color=0e75b6&style=flat" alt="lavishtembhare" /> </p>
+<div align="center">
+  <!-- Animated Obsidian & Gold Architectural Slice Header -->
+  <img src="https://capsule-render.vercel.app/api?type=slice&color=0:09090b,55:451a03,100:d97706&height=210&section=header&text=LAVISH%20TEMBHARE&fontSize=52&fontColor=fef3c7&fontAlign=38&fontAlignY=45&desc=Java%20Backend%20%E2%80%A2%20Unity%203D%20%E2%80%A2%20AI%2FML%20Explorer&descSize=18&descAlign=38&descAlignY=68&animation=fadeIn" width="100%" alt="Lavish Tembhare Header" />
+
+  <!-- Animated Amber Typing Banner -->
+  <a href="https://github.com/lavishtembhare">
+    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=21&duration=3200&pause=1000&color=F59E0B&center=true&vCenter=true&width=680&lines=%F0%9F%92%BB+Engineering+Scalable+Java+Backend+Systems;%F0%9F%8E%AE+Crafting+Interactive+Worlds+in+Unity+3D;%F0%9F%A4%96+Integrating+AI%2FML+into+Real-World+Apps" alt="Typing SVG" />
+  </a>
+
+  <br/>
+
+  <img src="https://komarev.com/ghpvc/?username=lavishtembhare&label=Profile%20views&color=d97706&style=for-the-badge" alt="lavishtembhare" />
+</div>
+
+---
 
 # 💫 About Me:
-🔭 I’m currently working on Deployable URL Shortner<br>🌱 I’m currently learning Unity 3D Game Development<br>💬 Ask me about backend architecture, AI/ML integration, or Unity game dev — I like mixing all three<br>⚡ Fun fact My skills section lists more programming languages than the human languages I actually speak
+🔭 I’m currently working on **Deployable URL Shortner**<br>
+🌱 I’m currently learning **Unity 3D Game Development**<br>
+💬 Ask me about **backend architecture, AI/ML integration, or Unity game dev** — I like mixing all three<br>
+⚡ Fun fact: **My skills section lists more programming languages than the human languages I actually speak**
 
 ## 🌐 Socials:
 
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/lavish.tembhare.39) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/lavish_tembhare) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/lavishtembhare) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/LavishTembhare) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/lavish_tembhare) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@lavishgameplay)  [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:lavishtembhare93@gmail.com)
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/lavish.tembhare.39) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/lavish_tembhare) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/lavishtembhare) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/LavishTembhare) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/lavish_tembhare) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@lavishgameplay) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:lavishtembhare93@gmail.com)
 
+---
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=lavishtembhare&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=lavishtembhare&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=lavishtembhare&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
+---
 
 # 💻 Tech Stack:
 ### Languages
@@ -35,9 +52,11 @@
 ### Tools & DevOps
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=for-the-badge&logo=Gradle&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
 
-<!--[![](https://visitcount.itsvg.in/api?id=lavishtembhare&icon=6&color=8)](https://visitcount.itsvg.in) -->
+---
 
-<!-- ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark) -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/lavishtembhare/lavishtembhare/output/snake.svg" alt="Snake animation" />
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-<img src="https://raw.githubusercontent.com/lavishtembhare/lavishtembhare/output/snake.svg" alt="Snake animation" />
+  <!-- Matching Obsidian & Gold Architectural Slice Footer -->
+  <img src="https://capsule-render.vercel.app/api?type=slice&color=0:d97706,45:451a03,100:09090b&height=100&section=footer" width="100%" alt="Footer" />
+</div>
